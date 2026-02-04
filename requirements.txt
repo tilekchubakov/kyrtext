@@ -1,0 +1,13 @@
+datasets
+evaluate
+matplotlib
+pandas
+pynvml
+tokenizers
+transformers
+tqdm
+torch 
+torchvision 
+torchaudio
+magic-timer
+wandb
